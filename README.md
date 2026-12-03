@@ -66,16 +66,17 @@ python3 -m http.server 4844
 | 4 You’re more than welcome to… / Feel free to… | c1 邀請、leo 邀 Leo 同行、f1 請吃冰淇淋、g1 翻譯阿嬤的「隨便坐」、g5 歡迎明年再來 |
 | 文化（說實話／問人） | t1 廟要不要脫鞋（右進）、l1 天燈顏色「我不確定，問老闆」、g4 紅包（雙手接、不當面拆，限時） |
 
-干擾選項三種：典型台灣學生錯誤（is take place / people usually flying / make sure you to bring / welcome to coming / it is hold / feel free try…）、太兇太絕對（You must… / Never… / Are you crazy?）、不實或沒幫助。
+干擾選項（2026-12-04 依 Richard 要求改版：**遊戲裡不出現任何文法錯誤**，所有選項的英文都正確）三種：社交上失禮（看不起人、太直接、推卸、不顧別人、文化上失禮）、太兇太絕對（You must… / Never… / Are you crazy?）、不實或沒幫助。
 **說錯的後果都在故事裡**，例如：
-- “It is take place…” → 朋友以為元宵節已經過了，難過；
-- “Make sure you to bring cash” → 朋友聽成「帶兩個」，沒領錢 → 小吃只收現金要你付、天燈要你全付、沒錢買鳳梨酥給阿嬤（到阿嬤家朋友很尷尬）；
-- “Feel free try one!” → 朋友以為「免費」拿了就走，老闆大喊，你要付錢道歉；
-- “Make sure you meeting me at 11” → 朋友在宿舍等你，晚一小時出發；
-- “Any time is fine” → 下午才出發 → 平溪線客滿等 50 分 → 天燈賣完 → 軌道封閉放不到天燈 → 阿嬤等到湯涼 → 錯過 9:10 的車要坐計程車（NT$900，沒錢就要朋友自己付或舅舅開車送）；
-- “Make sure you stepping off the tracks” → 朋友愣住，天燈被火車壓爛（有錢有時間才能再買）；
-- “It is hold in Pingxi” → Leo 跑錯小鎮，後來生氣地出現；幫對 Leo → 他之後可以分你天燈；
-- 廟裡說錯 → 朋友拿供品，被阿姨請出去；說對 → 阿姨告訴你「五點那班車比較不擠」（少等 20–40 分）＋解鎖隱藏星星。
+- “Everybody knows that.” → 朋友不敢再問；“Your country doesn’t have cool festivals” → 朋友受傷；
+- “Bring whatever you want. I’m not your mom.” → 朋友沒領錢 → 小吃只收現金要你付、天燈要你全付、沒錢買鳳梨酥給阿嬤；
+- “Just take one. You can pay later.” → 朋友拿了就走，老闆大喊，你要付錢道歉；
+- “Let’s meet at 11. You know where. 😉” → 朋友在宿舍等你，晚一小時出發；
+- “Any time is fine” → 下午才出發 → 平溪線客滿等 50 分 → 天燈賣完 → 軌道封閉放不到天燈 → 阿嬤等到湯涼 → 錯過 9:10 的車要坐計程車（NT$900）；
+- “Forget your bag! Push to the front!” → 被路人罵，推擠中錢包被偷；
+- “Wait! Take a selfie with the train first!” → 天燈被火車壓爛；
+- “Yes, today. Just follow the crowd.” → Leo 跟錯人群到別的小鎮；幫對 Leo → 他之後可以分你天燈；
+- “The gods don’t really eat them, so take one.” → 朋友拿供品，被阿姨請出去；說對 → 阿姨告訴你「五點那班車比較不擠」＋解鎖隱藏星星。
 
 ### 資源
 - 時鐘（每個選擇、排隊、坐錯車都會用掉時間）：天燈 4:30 PM 後剩很少（沒問老闆就買不到）、5:15 PM 賣完；5:30 PM 前放是金黃色天空（回憶多 1）；6:30 PM 軌道封閉；7:00 PM 後到阿嬤家算遲到；9:10 PM 最後一班好搭的車。
