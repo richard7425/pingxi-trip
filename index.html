@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Trip to Pingxi · Leisure English Week 13</title>
+<style>
+  :root{
+    --p:#7B3FE4; --p2:#5B26B8; --tint:#F3EEFD; --ink:#1B1830; --body:#4A4660; --muted:#8A86A0;
+    --ok:#1E8E5A; --okbg:#E6F5EE; --no:#C2410C; --nobg:#FDEEE6; --line:#E6E1F3; --bg:#FBFAFE;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif;-webkit-text-size-adjust:100%}
+  .wrap{max-width:560px;margin:0 auto;padding:16px 16px 40px;min-height:100vh;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .dot{width:10px;height:10px;background:var(--p);border-radius:2px}
+  .kicker{font-size:12px;letter-spacing:.14em;color:var(--p);font-weight:700;text-transform:uppercase}
+  .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+  .bar i{display:block;height:100%;width:0;background:var(--p);transition:width .4s}
+  .meters{display:flex;gap:10px;margin-bottom:14px}
+  .meter{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+  .meter b{display:block;font-size:20px}
+  .meter span{font-size:12px;color:var(--muted)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+  .scene{font-size:15px;color:var(--body);line-height:1.5;margin:0 0 12px}
+  .say{display:flex;gap:10px;align-items:flex-start;margin:6px 0 14px}
+  .who{flex:none;width:38px;height:38px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-size:20px}
+  .bubble{background:var(--tint);border-radius:4px 16px 16px 16px;padding:10px 14px;font-size:18px;line-height:1.4;font-weight:600}
+  .task{font-size:13px;color:var(--p);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 8px}
+  button{font:inherit}
+  .opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:13px 14px;margin:0 0 10px;font-size:17px;line-height:1.35;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+  .opt:hover{border-color:var(--p)}
+  .opt:disabled{cursor:default}
+  .opt.right{border-color:var(--ok);background:var(--okbg)}
+  .opt.wrong{border-color:var(--no);background:var(--nobg);opacity:.75}
+  .fb{border-radius:14px;padding:12px 14px;margin:4px 0 12px;font-size:15px;line-height:1.45;display:none}
+  .fb.ok{display:block;background:var(--okbg);color:#145A3A}
+  .fb.no{display:block;background:var(--nobg);color:#8A2E07}
+  .fb small{display:block;margin-top:4px;opacity:.85}
+  .row{display:flex;gap:10px;align-items:center;margin-top:6px}
+  .btn{flex:1;border:0;border-radius:14px;padding:14px;font-size:17px;font-weight:700;background:var(--p);color:#fff;cursor:pointer}
+  .btn.ghost{flex:none;background:#fff;color:var(--p);border:2px solid var(--line);font-weight:600;font-size:14px;padding:10px 12px}
+  .zh{display:none;margin-top:10px;background:#FFF9E8;border:1px dashed #E7C873;border-radius:12px;padding:10px 12px;font-size:14px;color:#6B5310;line-height:1.55}
+  .zh.on{display:block}
+  .tip{font-size:13px;color:var(--muted);margin-top:10px}
+  h1{font-size:30px;line-height:1.15;margin:8px 0 10px;letter-spacing:-.5px}
+  .lead{font-size:16px;color:var(--body);line-height:1.55}
+  ul.goals{padding-left:18px;color:var(--body);line-height:1.6;font-size:15px}
+  .pat{font-size:14px;background:var(--tint);border-radius:12px;padding:10px 12px;line-height:1.6;margin:10px 0}
+  .pat b{color:var(--p2)}
+  .big{font-size:44px;text-align:center;margin:6px 0}
+  .center{text-align:center}
+  .list li{margin-bottom:8px;line-height:1.4}
+  input{font:inherit;font-size:17px;width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:12px;margin:6px 0 4px}
+  .foot{margin-top:auto;padding-top:20px;font-size:11px;color:var(--muted);text-align:center}
+  .badge{display:inline-block;background:var(--p);color:#fff;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:700;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+/* A Trip to Pingxi — a choose-your-answer story for Leisure English Week 13 (A2).
+   Everything stays on the student's phone: nothing is sent anywhere. */
+const S = [
+ { place:"🏫 At school", who:"👩🏼", scene:"Mia is an exchange student from Germany. She is in your class. Next week is the Lantern Festival.",
+   say:"What is the Lantern Festival? When is it?", task:"Pattern 1 · When is it?",
+   zh:"Mia 是德國來的交換學生。她問：元宵節是什麼？什麼時候？<br>提示：is held = 舉行；lunar month = 農曆月份",
+   opts:[
+    {t:"It is held on the 15th day of the first lunar month.", ok:true, fb:"Great! <b>is held</b> + time. Mia writes the date in her phone.", zh:"很好！is held + 時間。"},
+    {t:"It is take place in February.", fb:"Not quite. Say <b>It takes place</b> or <b>It is held</b>. Never “is take place”.", zh:"文法錯：要說 takes place 或 is held，不能說 is take place。"},
+    {t:"I don’t know. Ask Google.", fb:"Mia looks a little sad. She wants to hear it from you!", zh:"Mia 有點失望，她想聽你說。"}
+   ]},
+ { place:"🏫 At school", who:"👩🏼", scene:"Mia looks at photos of sky lanterns on her phone.",
+   say:"What do people do at the festival?", task:"Pattern 2 · What do people do?",
+   zh:"她問：大家在元宵節做什麼？<br>提示：usually = 通常；wish = 願望；sky lantern = 天燈",
+   opts:[
+    {t:"During the festival, people usually write wishes on sky lanterns.", ok:true, fb:"Perfect! <b>During …, people usually + verb</b>.", zh:"完全正確！During …, people usually + 原形動詞。"},
+    {t:"Every Taiwanese person must fly a lantern.", fb:"Too strong! Not every person does it. Use <b>people usually</b>.", zh:"太絕對了，不是每個人都這樣。用 people usually。"},
+    {t:"During the festival, people usually flying lanterns.", fb:"Almost! After <b>usually</b>, use the base verb: <b>fly</b>, not “flying”.", zh:"usually 後面接原形動詞：fly，不是 flying。"}
+   ]},
+ { place:"🏫 At school", who:"🙂", scene:"You want to take Mia to Pingxi. Invite her!",
+   say:"(What do you say to Mia?)", task:"Pattern 4 · Invite your friend",
+   zh:"你想邀請 Mia 一起去平溪。<br>提示：You’re more than welcome to + 原形動詞 = 非常歡迎你…",
+   opts:[
+    {t:"You’re more than welcome to come with me to Pingxi.", ok:true, fb:"Warm and friendly! It is easy for Mia to say yes.", zh:"很溫暖，Mia 很容易答應。"},
+    {t:"You must come with me.", fb:"Too strong. It sounds like an order. Try a warm invitation.", zh:"太強硬，像命令。"},
+    {t:"You’re more than welcome to coming.", fb:"Close! <b>to</b> + base verb: <b>to come</b>.", zh:"to 後面接原形：to come。"}
+   ]},
+ { place:"📱 On LINE", who:"👩🏼", scene:"Mia says yes! The night before, she sends you a message.",
+   say:"Is there anything I should know? 🙂", task:"Pattern 3 · Warning 1",
+   zh:"她傳訊息問：有什麼我該知道的嗎？<br>提示：Make sure you … , or you might … = 一定要…，不然可能會…；cash = 現金；food stand = 小吃攤",
+   opts:[
+    {t:"Make sure you bring cash, or you might not buy any food.", ok:true, fb:"Useful! Many small food stands only take cash.", zh:"很實用！很多小吃攤只收現金。"},
+    {t:"Make sure you bring your passport, or you might go to jail.", fb:"Not true! Don’t scare your friend. 😅", zh:"不是真的，不要嚇她。"},
+    {t:"Make sure you to bring cash.", fb:"Almost! Delete <b>to</b>: Make sure you <b>bring</b> cash.", zh:"把 to 拿掉：Make sure you bring cash。"}
+   ]},
+ { place:"📱 On LINE", who:"👩🏼", scene:"Mia sends another message.",
+   say:"What time should we go?", task:"Pattern 3 · Warning 2",
+   zh:"她問：我們幾點去比較好？<br>提示：crowded = 很擠；train = 火車",
+   opts:[
+    {t:"Make sure you get there before six, or you might not get on the train.", ok:true, fb:"Good warning! The Pingxi trains get very crowded.", zh:"很好的提醒！平溪線火車會非常擠。"},
+    {t:"Any time is fine. It’s never crowded.", fb:"Oh no! Thousands of people go. It is very crowded.", zh:"錯了，會有好幾千人，非常擠。"},
+    {t:"Let’s go at midnight.", fb:"Too late! Most people go in the late afternoon or evening.", zh:"太晚了，大家通常傍晚去。"}
+   ]},
+ { place:"🏮 A small temple in Pingxi", who:"👩🏼", scene:"On the way, you visit a small temple. Mia stops at the door.",
+   say:"Do I take off my shoes?", task:"Do or Don’t?",
+   zh:"路上你們去一間小廟，Mia 在門口問：要脫鞋嗎？<br>提示：keep … on = 穿著；step over = 跨過；the wooden bar = 門檻",
+   opts:[
+    {t:"No, people keep their shoes on. Go in through the door on the right.", ok:true, fb:"Right! In most Taiwanese temples, you keep your shoes on. In on the right, out on the left.", zh:"對！台灣廟宇通常不用脫鞋，右進左出。"},
+    {t:"Yes, take them off, like in Japan.", fb:"Not here. In most temples in Taiwan, people keep their shoes on.", zh:"台灣廟宇通常不用脫鞋。"},
+    {t:"Step on the wooden bar at the door. It’s lucky!", fb:"Don’t! <b>Step over</b> the bar. Many people think stepping on it is rude.", zh:"不要踩門檻，要跨過去，很多人覺得踩門檻不禮貌。"}
+   ]},
+ { place:"🏮 A lantern shop", who:"👩🏼", scene:"You buy a sky lantern. It has four colors. Mia is curious.",
+   say:"Why are the lanterns different colors?", task:"Be honest · I’m not sure",
+   zh:"她問：為什麼天燈有不同顏色？如果你不知道，誠實說也沒關係。<br>提示：I’m not sure = 我不確定；shop owner = 老闆",
+   opts:[
+    {t:"Sorry, I’m not sure. Let’s ask the shop owner.", ok:true, fb:"Honest and helpful! The owner says each color is for a different kind of wish, like health, money or love.", zh:"誠實又有幫助！老闆說每個顏色代表不同的願望，例如健康、財運、愛情。"},
+    {t:"Red is for aliens and blue is for fish.", fb:"Don’t make up answers! It’s OK to say “I’m not sure.”", zh:"不要亂編，說「I’m not sure」就可以。"},
+    {t:"(Say nothing and look at your phone.)", fb:"Mia feels ignored. Try: “Sorry, I’m not sure. Let’s ask …”", zh:"Mia 覺得被忽略。可以說：Sorry, I’m not sure. Let’s ask …"}
+   ]},
+ { place:"✍️ Writing on the lantern", who:"👩🏼", scene:"You both hold a brush. Mia looks at the white paper.",
+   say:"What should I write?", task:"Festival words",
+   zh:"她問：我要寫什麼？<br>提示：wish = 願望；health = 健康",
+   opts:[
+    {t:"Write a wish. For example, “Good health for my family.”", ok:true, fb:"Lovely! Mia writes a wish for her family in Germany.", zh:"很好！Mia 為德國的家人寫了願望。"},
+    {t:"Write your phone number.", fb:"Hmm… that’s not a wish! 😄", zh:"這不是願望啦！"},
+    {t:"You can only write in Chinese.", fb:"Not true! People write wishes in any language.", zh:"不對，任何語言都可以寫。"}
+   ]},
+ { place:"🍲 Dinner at Grandma’s house", who:"👵", scene:"After the lanterns, your grandmother invites Mia to dinner. She brings a bowl of small, sweet rice balls.",
+   say:"Mia whispers: “What is this?”", task:"Pattern 2 · Festival food",
+   zh:"阿嬤請 Mia 吃晚餐，端出一碗湯圓。Mia 小聲問：這是什麼？<br>提示：sweet rice balls = 湯圓",
+   opts:[
+    {t:"It’s tangyuan, sweet rice balls. People usually eat them during the Lantern Festival.", ok:true, fb:"Excellent! Food word + Pattern 2. Grandma smiles.", zh:"太好了！食物＋Pattern 2，阿嬤笑了。"},
+    {t:"It’s mooncake. We eat it every day.", fb:"No! Mooncakes are for Mid-Autumn Festival. This is tangyuan.", zh:"不對，月餅是中秋節的；這是湯圓。"},
+    {t:"Don’t eat it. It’s for the gods.", fb:"No, it’s dinner! Grandma made it for you both.", zh:"不是，這是晚餐，阿嬤煮給你們吃的。"}
+   ]},
+ { place:"🧧 Before you leave", who:"👩🏼", scene:"Grandma gives Mia a small red envelope. Mia looks surprised.",
+   say:"What do I do?", task:"Do or Don’t?",
+   zh:"阿嬤給 Mia 一個小紅包，她嚇一跳，問：我該怎麼做？<br>提示：both hands = 雙手；in front of = 在…面前",
+   opts:[
+    {t:"Take it with both hands and say “Thank you.”", ok:true, fb:"Perfect! Use both hands. Many people don’t open it in front of the giver.", zh:"完全正確！雙手接，很多人不會當面打開。"},
+    {t:"Open it now and count the money.", fb:"Hmm. Many people wait and open it later, not in front of Grandma.", zh:"很多人會之後再打開，不會在阿嬤面前數。"},
+    {t:"Say no. Taking money is rude.", fb:"Here it’s polite to take it — with both hands and a thank-you!", zh:"在這裡收下才有禮貌，雙手接、說謝謝。"}
+   ]}
+];
+
+const KEY='le13-pingxi-v1';
+let st = load() || {i:-1, happy:50, stars:0, first:{}, tried:{}, name:''};
+function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+const app=document.getElementById('app');
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+function shell(inner, progress){
+  return `<header><span class="dot"></span><span class="kicker">Leisure English · Week 13</span></header>
+  ${progress!=null?`<div class="bar"><i style="width:${progress}%"></i></div>`:''}
+  ${inner}<div class="foot">A Trip to Pingxi · nothing you type leaves this phone</div>`;
+}
+function meters(){
+  const h=Math.max(0,Math.min(100,st.happy));
+  const face=h>=85?'😄':h>=65?'🙂':h>=45?'😐':'😟';
+  return `<div class="meters"><div class="meter"><b>${face} ${h}</b><span>Mia’s happiness</span></div>
+          <div class="meter"><b>⭐ ${st.stars}</b><span>English stars (first try)</span></div></div>`;
+}
+
+function start(){
+  app.innerHTML=shell(`<div class="card">
+    <div class="big">🏮</div>
+    <h1>A Trip to Pingxi</h1>
+    <p class="lead">Mia is an exchange student from Germany. Take her to the <b>Pingxi Sky Lantern Festival</b>. Choose what to say. Make it a great day!</p>
+    <div class="pat"><b>Use the four patterns:</b><br>
+      1 It <b>is held</b> / <b>takes place</b> …<br>
+      2 <b>During</b> …, <b>people usually</b> + verb<br>
+      3 <b>Make sure you</b> …, <b>or you might</b> …<br>
+      4 <b>You’re more than welcome to</b> …</div>
+    <label for="nm" style="font-size:14px;color:var(--body)">Your name (only shown on your result screen):</label>
+    <input id="nm" maxlength="30" value="${esc(st.name||'')}" placeholder="e.g. Kevin">
+    <div class="row"><button class="btn" id="go">Start ▶</button></div>
+    <p class="tip">10 short scenes · about 8 minutes · tap “中文提示” if you need help.</p>
+  </div>`, null);
+  document.getElementById('go').onclick=()=>{st.name=document.getElementById('nm').value.trim(); st.i=0; save(); scene();};
+}
+
+function scene(){
+  const k=st.i, s=S[k];
+  const tried=st.tried[k]||[];
+  const solved=tried.some(j=>s.opts[j].ok);
+  app.innerHTML=shell(`${meters()}<div class="card">
+    <div class="task">${s.place} · ${k+1} / ${S.length}</div>
+    <p class="scene">${s.scene}</p>
+    <div class="say"><div class="who">${s.who}</div><div class="bubble">${esc(s.say)}</div></div>
+    <div class="task">${s.task}</div>
+    <div id="opts">${order(k).map(j=>{const o=s.opts[j];const cls=tried.includes(j)?(o.ok?'right':'wrong'):'';
+      return `<button class="opt ${cls}" data-j="${j}" ${tried.includes(j)||solved?'disabled':''}>${esc(o.t)}</button>`}).join('')}</div>
+    <div class="fb" id="fb"></div>
+    <div class="row">
+      <button class="btn ghost" id="zhb">中文提示</button>
+      <button class="btn" id="next" style="${solved?'':'display:none'}">${k===S.length-1?'See my result ▶':'Next ▶'}</button>
+    </div>
+    <div class="zh" id="zh">${s.zh}</div>
+  </div>`, Math.round(k/S.length*100));
+  if(tried.length){showFb(s.opts[tried[tried.length-1]]);}
+  document.getElementById('zhb').onclick=()=>document.getElementById('zh').classList.toggle('on');
+  document.getElementById('next').onclick=()=>{st.i++; save(); st.i>=S.length?result():scene(); window.scrollTo(0,0);};
+  document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(k,+b.dataset.j));
+}
+function order(k){ // fixed shuffle per scene so the right answer is not always first
+  const n=S[k].opts.length, a=[...Array(n).keys()];
+  const seed=(k*7+3)%n; return a.map((_,i)=>a[(i+seed)%n]);
+}
+function showFb(o){
+  const fb=document.getElementById('fb');
+  fb.className='fb '+(o.ok?'ok':'no');
+  fb.innerHTML=(o.ok?'✅ ':'❌ ')+o.fb+`<small>${o.zh}</small>`+(o.ok?'':'<small><b>Try again!</b></small>');
+}
+function choose(k,j){
+  const s=S[k], o=s.opts[j];
+  st.tried[k]=st.tried[k]||[];
+  if(st.tried[k].includes(j)) return;
+  const firstTry=st.tried[k].length===0;
+  st.tried[k].push(j);
+  if(o.ok){ st.happy+= firstTry?10:4; if(firstTry){st.stars+=1; st.first[k]=true;} }
+  else { st.happy-=6; }
+  st.happy=Math.max(0,Math.min(100,st.happy));
+  save(); scene();
+}
+
+function result(){
+  const h=Math.max(0,Math.min(100,st.happy));
+  const end = h>=85?["😄","Best day ever!","Mia: “Thank you so much! I will never forget Pingxi. Your grandma is the best!”"]
+            : h>=60?["🙂","A good day!","Mia: “That was fun! The trains were busy, but I loved the lanterns.”"]
+            : ["😐","An OK day","Mia: “It was interesting… but I was confused sometimes. Let’s try again?”"];
+  const good=S.map(s=>s.opts.find(o=>o.ok).t);
+  app.innerHTML=shell(`<div class="card center">
+    <div class="big">${end[0]}</div>
+    <h1>${end[1]}</h1>
+    <p class="lead">${end[2]}</p>
+    ${meters()}
+    <p class="lead"><span class="badge">${esc(st.name||'Player')}</span>${st.stars} / ${S.length} right on the first try</p>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div class="task">Say it! · Pairs</div>
+    <p class="scene">Choose <b>three</b> sentences. Say them to a partner <b>without looking</b>. Then tell a partner about a festival <b>you</b> know with the same patterns.</p>
+    <ol class="list">${good.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
+    <p class="tip">📸 Take a screenshot of the top of this page for your teacher.</p>
+    <div class="row"><button class="btn ghost" id="again">Play again</button></div>
+  </div>`, 100);
+  document.getElementById('again').onclick=()=>{const n=st.name; st={i:-1,happy:50,stars:0,first:{},tried:{},name:n}; save(); start();};
+}
+
+if(st.i<0) start(); else if(st.i>=S.length) result(); else scene();
+</script>
+</body>
+</html>
