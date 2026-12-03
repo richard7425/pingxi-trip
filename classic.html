@@ -63,84 +63,84 @@
    Everything stays on the student's phone: nothing is sent anywhere. */
 const S = [
  { place:"🏫 At school", who:"👩🏼", scene:"Mia is an exchange student from Germany. She is in your class. Next week is the Lantern Festival.",
-   say:"What is the Lantern Festival? When is it?", task:"Pattern 1 · When is it?",
+   say:"What is the Lantern Festival? When is it?", task:"When is it?",
    zh:"Mia 是德國來的交換學生。她問：元宵節是什麼？什麼時候？<br>提示：is held = 舉行；lunar month = 農曆月份",
    opts:[
-    {t:"It is held on the 15th day of the first lunar month.", ok:true, fb:"Great! <b>is held</b> + time. Mia writes the date in her phone.", zh:"很好！is held + 時間。"},
-    {t:"It is take place in February.", fb:"Not quite. Say <b>It takes place</b> or <b>It is held</b>. Never “is take place”.", zh:"文法錯：要說 takes place 或 is held，不能說 is take place。"},
-    {t:"I don’t know. Ask Google.", fb:"Mia looks a little sad. She wants to hear it from you!", zh:"Mia 有點失望，她想聽你說。"}
+    {t:"It is held on the 15th day of the first lunar month.", ok:true, fb:"“The first full moon of the year? Cool!” Mia writes the date in her phone.", zh:"「一年的第一個滿月？好酷！」Mia 把日期記在手機裡。"},
+    {t:"It is held in February. Everybody knows that.", fb:"Mia’s smile gets smaller. “Oh… sorry. I didn’t know.” She doesn’t ask you more questions.", zh:"Mia 的笑容變小了：「喔…抱歉，我不知道。」她不敢再問你問題。"},
+    {t:"I don’t know. Ask Google.", fb:"“Oh. OK.” Mia looks at her phone instead of you.", zh:"「喔，好。」Mia 低頭看手機，不再看你。"}
    ]},
  { place:"🏫 At school", who:"👩🏼", scene:"Mia looks at photos of sky lanterns on her phone.",
-   say:"What do people do at the festival?", task:"Pattern 2 · What do people do?",
+   say:"What do people do at the festival?", task:"What do people do?",
    zh:"她問：大家在元宵節做什麼？<br>提示：usually = 通常；wish = 願望；sky lantern = 天燈",
    opts:[
-    {t:"During the festival, people usually write wishes on sky lanterns.", ok:true, fb:"Perfect! <b>During …, people usually + verb</b>.", zh:"完全正確！During …, people usually + 原形動詞。"},
-    {t:"Every Taiwanese person must fly a lantern.", fb:"Too strong! Not every person does it. Use <b>people usually</b>.", zh:"太絕對了，不是每個人都這樣。用 people usually。"},
-    {t:"During the festival, people usually flying lanterns.", fb:"Almost! After <b>usually</b>, use the base verb: <b>fly</b>, not “flying”.", zh:"usually 後面接原形動詞：fly，不是 flying。"}
+    {t:"During the festival, people usually write wishes on sky lanterns.", ok:true, fb:"“Wishes in the sky! That’s so beautiful,” Mia says. “I already know my wish.”", zh:"「把願望送上天空！好美喔，」Mia 說，「我已經想好我的願望了。」"},
+    {t:"Every Taiwanese person must fly a lantern, or they will have bad luck.", fb:"Mia looks worried. “Bad luck? What if I can’t fly one?” She asks you about it three more times.", zh:"Mia 看起來很擔心：「會倒楣？那如果我沒放到天燈怎麼辦？」她又問了你三次。"},
+    {t:"During the festival, people usually fly lanterns. Germany doesn’t have cool festivals like that, right?", fb:"Mia stops smiling. “We have festivals too, you know.” She sounds a little hurt.", zh:"Mia 收起笑容：「我們也有節慶好嗎。」她聽起來有點受傷。"}
    ]},
  { place:"🏫 At school", who:"🙂", scene:"You want to take Mia to Pingxi. Invite her!",
-   say:"(What do you say to Mia?)", task:"Pattern 4 · Invite your friend",
-   zh:"你想邀請 Mia 一起去平溪。<br>提示：You’re more than welcome to + 原形動詞 = 非常歡迎你…",
+   say:"(What do you say to Mia?)", task:"Invite your friend",
+   zh:"你想邀請 Mia 一起去平溪。<br>提示：You’re more than welcome to … = 非常歡迎你…",
    opts:[
-    {t:"You’re more than welcome to come with me to Pingxi.", ok:true, fb:"Warm and friendly! It is easy for Mia to say yes.", zh:"很溫暖，Mia 很容易答應。"},
-    {t:"You must come with me.", fb:"Too strong. It sounds like an order. Try a warm invitation.", zh:"太強硬，像命令。"},
-    {t:"You’re more than welcome to coming.", fb:"Close! <b>to</b> + base verb: <b>to come</b>.", zh:"to 後面接原形：to come。"}
+    {t:"You’re more than welcome to come with me to Pingxi.", ok:true, fb:"Mia’s eyes light up. “Really? I’d love to! Thank you!”", zh:"Mia 眼睛一亮：「真的嗎？我超想去！謝謝你！」"},
+    {t:"You must come with me.", fb:"Mia blinks. “Must? Um… OK, if I have to.” She smiles, but only a little.", zh:"Mia 眨了眨眼：「一定要？呃…好吧，如果非去不可的話。」她勉強笑了一下。"},
+    {t:"You’re more than welcome to come, but you have to pay for my train ticket.", fb:"Mia blinks. “Oh… OK, I can pay.” She doesn’t sound so happy about the plan now.", zh:"Mia 眨了眨眼：「喔…好，我可以付。」她聽起來對這個計畫沒那麼開心了。"}
    ]},
  { place:"📱 On LINE", who:"👩🏼", scene:"Mia says yes! The night before, she sends you a message.",
-   say:"Is there anything I should know? 🙂", task:"Pattern 3 · Warning 1",
+   say:"Is there anything I should know? 🙂", task:"Give a useful tip",
    zh:"她傳訊息問：有什麼我該知道的嗎？<br>提示：Make sure you … , or you might … = 一定要…，不然可能會…；cash = 現金；food stand = 小吃攤",
    opts:[
-    {t:"Make sure you bring cash, or you might not buy any food.", ok:true, fb:"Useful! Many small food stands only take cash.", zh:"很實用！很多小吃攤只收現金。"},
-    {t:"Make sure you bring your passport, or you might go to jail.", fb:"Not true! Don’t scare your friend. 😅", zh:"不是真的，不要嚇她。"},
-    {t:"Make sure you to bring cash.", fb:"Almost! Delete <b>to</b>: Make sure you <b>bring</b> cash.", zh:"把 to 拿掉：Make sure you bring cash。"}
+    {t:"Make sure you bring cash, or you might not buy any food.", ok:true, fb:"“Cash, got it! 👍 I’ll stop at the ATM tonight.”", zh:"「現金，收到！👍 我今晚去領錢。」"},
+    {t:"Make sure you bring your passport, or you might go to jail.", fb:"Mia: “Jail?! 😱” She doesn’t sleep well that night.", zh:"Mia：「坐牢？！😱」她那晚睡不好。"},
+    {t:"Bring whatever you want. I’m not your mom. 😂", fb:"Mia: “Haha… OK. 😅” She doesn’t ask again, and she doesn’t get any cash.", zh:"Mia：「哈哈…好喔。😅」她沒有再問，也沒有去領錢。"}
    ]},
  { place:"📱 On LINE", who:"👩🏼", scene:"Mia sends another message.",
-   say:"What time should we go?", task:"Pattern 3 · Warning 2",
+   say:"What time should we go?", task:"Give a useful tip",
    zh:"她問：我們幾點去比較好？<br>提示：crowded = 很擠；train = 火車",
    opts:[
-    {t:"Make sure you get there before six, or you might not get on the train.", ok:true, fb:"Good warning! The Pingxi trains get very crowded.", zh:"很好的提醒！平溪線火車會非常擠。"},
-    {t:"Any time is fine. It’s never crowded.", fb:"Oh no! Thousands of people go. It is very crowded.", zh:"錯了，會有好幾千人，非常擠。"},
-    {t:"Let’s go at midnight.", fb:"Too late! Most people go in the late afternoon or evening.", zh:"太晚了，大家通常傍晚去。"}
+    {t:"Make sure you get there before six, or you might not get on the train.", ok:true, fb:"“Before six. Got it!” Mia sets an alarm.", zh:"「六點前，收到！」Mia 設了鬧鐘。"},
+    {t:"Any time is fine. It’s never crowded.", fb:"Mia sleeps in. The next day, the train is full and you wait an hour on the platform.", zh:"Mia 睡到很晚。隔天火車客滿，你們在月台等了一小時。"},
+    {t:"Let’s go at midnight.", fb:"Mia: “Midnight? Are there trains then?” She looks it up. There aren’t many.", zh:"Mia：「半夜？那時還有火車嗎？」她上網查了一下，幾乎沒有。"}
    ]},
  { place:"🏮 A small temple in Pingxi", who:"👩🏼", scene:"On the way, you visit a small temple. Mia stops at the door.",
    say:"Do I take off my shoes?", task:"Do or Don’t?",
    zh:"路上你們去一間小廟，Mia 在門口問：要脫鞋嗎？<br>提示：keep … on = 穿著；step over = 跨過；the wooden bar = 門檻",
    opts:[
-    {t:"No, people keep their shoes on. Go in through the door on the right.", ok:true, fb:"Right! In most Taiwanese temples, you keep your shoes on. In on the right, out on the left.", zh:"對！台灣廟宇通常不用脫鞋，右進左出。"},
-    {t:"Yes, take them off, like in Japan.", fb:"Not here. In most temples in Taiwan, people keep their shoes on.", zh:"台灣廟宇通常不用脫鞋。"},
-    {t:"Step on the wooden bar at the door. It’s lucky!", fb:"Don’t! <b>Step over</b> the bar. Many people think stepping on it is rude.", zh:"不要踩門檻，要跨過去，很多人覺得踩門檻不禮貌。"}
+    {t:"No, people keep their shoes on. Go in through the door on the right.", ok:true, fb:"The temple auntie smiles and nods. Mia follows you through the right door.", zh:"廟裡的阿姨笑著點頭。Mia 跟著你從右邊的門進去。"},
+    {t:"Yes, take them off, like in Japan.", fb:"Mia walks in her socks on the cold, wet floor. The temple auntie points at her feet and laughs.", zh:"Mia 穿著襪子走在又冷又濕的地上。廟裡的阿姨指著她的腳笑了。"},
+    {t:"Step on the wooden bar at the door. It’s lucky!", fb:"Mia steps on it. An old man frowns and shakes his head. Mia’s face goes red.", zh:"Mia 踩了上去。一位老先生皺眉搖頭。Mia 的臉都紅了。"}
    ]},
  { place:"🏮 A lantern shop", who:"👩🏼", scene:"You buy a sky lantern. It has four colors. Mia is curious.",
    say:"Why are the lanterns different colors?", task:"Be honest · I’m not sure",
    zh:"她問：為什麼天燈有不同顏色？如果你不知道，誠實說也沒關係。<br>提示：I’m not sure = 我不確定；shop owner = 老闆",
    opts:[
-    {t:"Sorry, I’m not sure. Let’s ask the shop owner.", ok:true, fb:"Honest and helpful! The owner says each color is for a different kind of wish, like health, money or love.", zh:"誠實又有幫助！老闆說每個顏色代表不同的願望，例如健康、財運、愛情。"},
-    {t:"Red is for aliens and blue is for fish.", fb:"Don’t make up answers! It’s OK to say “I’m not sure.”", zh:"不要亂編，說「I’m not sure」就可以。"},
-    {t:"(Say nothing and look at your phone.)", fb:"Mia feels ignored. Try: “Sorry, I’m not sure. Let’s ask …”", zh:"Mia 覺得被忽略。可以說：Sorry, I’m not sure. Let’s ask …"}
+    {t:"Sorry, I’m not sure. Let’s ask the shop owner.", ok:true, fb:"The owner smiles and points to a sign: each color is for a different kind of wish, like health, money or love.", zh:"老闆笑著指向牌子：每個顏色代表不同的願望，例如健康、財運、愛情。"},
+    {t:"Red is for aliens and blue is for fish.", fb:"Mia believes you. Then the owner laughs and points at a sign on the wall. Mia’s face goes red.", zh:"Mia 相信了你。結果老闆笑著指向牆上的牌子，Mia 的臉都紅了。"},
+    {t:"(Say nothing and look at your phone.)", fb:"Mia waits. Then she walks over to the owner and asks by herself.", zh:"Mia 等了一下，然後自己走去問老闆。"}
    ]},
  { place:"✍️ Writing on the lantern", who:"👩🏼", scene:"You both hold a brush. Mia looks at the white paper.",
    say:"What should I write?", task:"Festival words",
    zh:"她問：我要寫什麼？<br>提示：wish = 願望；health = 健康",
    opts:[
-    {t:"Write a wish. For example, “Good health for my family.”", ok:true, fb:"Lovely! Mia writes a wish for her family in Germany.", zh:"很好！Mia 為德國的家人寫了願望。"},
-    {t:"Write your phone number.", fb:"Hmm… that’s not a wish! 😄", zh:"這不是願望啦！"},
-    {t:"You can only write in Chinese.", fb:"Not true! People write wishes in any language.", zh:"不對，任何語言都可以寫。"}
+    {t:"Write a wish. For example, “Good health for my family.”", ok:true, fb:"Mia writes a wish for her family in Germany and takes a photo of it.", zh:"很好！Mia 為德國的家人寫了願望。"},
+    {t:"Write your phone number.", fb:"Mia writes her phone number in big letters. People walking by laugh. Mia’s face goes red.", zh:"Mia 用大字寫了自己的電話。路人看了都在笑，Mia 的臉都紅了。"},
+    {t:"You can only write in Chinese.", fb:"Mia copies Chinese characters very slowly. Then she sees English and Japanese wishes on other lanterns. “Why did you say Chinese only?”", zh:"Mia 很慢地照抄中文字。後來她看到別的天燈上有英文、日文的願望：「你為什麼說只能寫中文？」"}
    ]},
  { place:"🍲 Dinner at Grandma’s house", who:"👵", scene:"After the lanterns, your grandmother invites Mia to dinner. She brings a bowl of small, sweet rice balls.",
-   say:"Mia whispers: “What is this?”", task:"Pattern 2 · Festival food",
+   say:"Mia whispers: “What is this?”", task:"Festival food",
    zh:"阿嬤請 Mia 吃晚餐，端出一碗湯圓。Mia 小聲問：這是什麼？<br>提示：sweet rice balls = 湯圓",
    opts:[
-    {t:"It’s tangyuan, sweet rice balls. People usually eat them during the Lantern Festival.", ok:true, fb:"Excellent! Food word + Pattern 2. Grandma smiles.", zh:"太好了！食物＋Pattern 2，阿嬤笑了。"},
-    {t:"It’s mooncake. We eat it every day.", fb:"No! Mooncakes are for Mid-Autumn Festival. This is tangyuan.", zh:"不對，月餅是中秋節的；這是湯圓。"},
-    {t:"Don’t eat it. It’s for the gods.", fb:"No, it’s dinner! Grandma made it for you both.", zh:"不是，這是晚餐，阿嬤煮給你們吃的。"}
+    {t:"It’s tangyuan, sweet rice balls. People usually eat them during the Lantern Festival.", ok:true, fb:"Mia: “So tonight I’m part of the family?” Grandma smiles.", zh:"Mia：「所以今晚我也是家人了？」阿嬤笑了。"},
+    {t:"It’s mooncake. We eat it every day.", fb:"Mia says “Mooncake! Thank you!” to Grandma. Grandma laughs, then looks a little hurt. She made tangyuan all afternoon.", zh:"Mia 對阿嬤說：「月餅！謝謝！」阿嬤先是笑，然後有點受傷——她可是包了一下午的湯圓。"},
+    {t:"Don’t eat it. It’s for the gods.", fb:"Mia puts down her spoon. Grandma looks at Mia’s full bowl, and then at you.", zh:"Mia 放下湯匙。阿嬤看著 Mia 滿滿的碗，再看看你。"}
    ]},
  { place:"🧧 Before you leave", who:"👩🏼", scene:"Grandma gives Mia a small red envelope. Mia looks surprised.",
    say:"What do I do?", task:"Do or Don’t?",
    zh:"阿嬤給 Mia 一個小紅包，她嚇一跳，問：我該怎麼做？<br>提示：both hands = 雙手；in front of = 在…面前",
    opts:[
-    {t:"Take it with both hands and say “Thank you.”", ok:true, fb:"Perfect! Use both hands. Many people don’t open it in front of the giver.", zh:"完全正確！雙手接，很多人不會當面打開。"},
-    {t:"Open it now and count the money.", fb:"Hmm. Many people wait and open it later, not in front of Grandma.", zh:"很多人會之後再打開，不會在阿嬤面前數。"},
-    {t:"Say no. Taking money is rude.", fb:"Here it’s polite to take it — with both hands and a thank-you!", zh:"在這裡收下才有禮貌，雙手接、說謝謝。"}
+    {t:"Take it with both hands and say “Thank you.”", ok:true, fb:"“Xie xie, Grandma!” Grandma laughs and hugs Mia.", zh:"「謝謝阿嬤！」阿嬤笑著抱了 Mia 一下。"},
+    {t:"Open it now and count the money.", fb:"Mia counts: “One hundred, two hundred…” Your uncle coughs. Grandma’s smile gets smaller.", zh:"Mia 開始數：「一百、兩百…」舅舅咳了一聲。阿嬤的笑容變小了。"},
+    {t:"Say no three times. Taking money is rude.", fb:"Mia says no, again and again. Grandma’s hands stay in the air. At last she puts the envelope away.", zh:"Mia 一直說不要。阿嬤的手停在半空中，最後把紅包收回口袋。"}
    ]}
 ];
 
@@ -211,7 +211,7 @@ function order(k){ // fixed shuffle per scene so the right answer is not always 
 function showFb(o){
   const fb=document.getElementById('fb');
   fb.className='fb '+(o.ok?'ok':'no');
-  fb.innerHTML=(o.ok?'✅ ':'❌ ')+o.fb+`<small>${o.zh}</small>`+(o.ok?'':'<small><b>Try again!</b></small>');
+  fb.innerHTML=(o.ok?'✅ ':'❌ ')+o.fb+`<small>${o.zh}</small>`+(o.ok?'':'<small><b>Choose again.</b></small>');
 }
 function choose(k,j){
   const s=S[k], o=s.opts[j];
